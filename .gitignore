@@ -7,9 +7,9 @@ sources/
 # 浏览器会话、Edge profile 与抓取中间件（含登录态，绝不入库）
 sessions/
 
-# Obsidian 本地工作区状态（vault 在子目录，需用 ** 前缀才匹配）
-**/.obsidian/workspace*.json
-**/.obsidian/cache
+# Obsidian 本地配置（按课程提交要求，压缩包须排除 .obsidian/；
+# 本地保留即可让 vault 直接打开，Obsidian 会在首次打开时重建这些文件）
+**/.obsidian/
 **/.trash/
 
 # 系统文件
